@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@keyframes gradient-move {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-pulse {
+  background-size: 200% auto;
+  animation: gradient-move 3s linear infinite;
+}
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% auto;
+  animation: gradient 3s ease infinite;
+}
+
+/* Hiệu ứng nhấp nháy cho câu đối */
+.font-serif {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  letter-spacing: 10px;
+}
